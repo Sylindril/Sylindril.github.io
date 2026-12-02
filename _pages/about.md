@@ -20,9 +20,9 @@ latest_posts:
   enabled: false
 ---
 
-I work on agents in the [Machine Learning Department at Carnegie Mellon University](https://www.ml.cmu.edu/), though my interests are still rather versatile. The question I think about most is this: **how do you actually ask good questions?** How do you get a model to come up with questions that are genuinely novel—and scientifically meaningful?
+I work on agents in the [Machine Learning Department at Carnegie Mellon University](https://www.ml.cmu.edu/), where I'm fortunate to be advised by [William Cohen](https://www.cs.cmu.edu/~wcohen/). The question I think about most is this: **how do you actually ask good questions?** How do you get a model to come up with questions that are genuinely novel—and scientifically meaningful?
 
-To that end, I'm interested in reinforcement learning, agents, harnesses, and, lately, interpretability—not necessarily in that order. You can find my [CV]({{ '/cv/' | relative_url }}) here, and everything else below.
+To that end, my interests are rather versatile: reinforcement learning, agents, harnesses, and, lately, interpretability—not necessarily in that order. Recently, I've been thinking a lot about multi-agent systems: specifically on their robustness, scaling and communication. You can find my [CV]({{ '/cv/' | relative_url }}) here, and everything else below.
 
 I find myself spending most of my spare time with a history podcast, a good book, or in the gym. Increasingly, I've been getting back into [writing]({{ '/literary/' | relative_url }}) and theatre. I try to think about more than just AI—about society, history, good cinema, and tasteful prose—not to mention an endless stream of startup ideas of varying quality.
 
